@@ -19,4 +19,12 @@ A very often occurring example is the presence of the `SerializableAttribute` in
 
 In the specific case of `SerializableAttribute` it is just a dummy declaration. There is no binary serialization engine implemented in *Shim*, so binary serialization will not work for example in *Windows 8.1* or *Windows Phone 8 Silverlight* applications. It will, however, still work in .NET and *Xamarin* applications, as is further explained below.
 
-### 
+### How it works
+
+*Shim* comes in many versions for different platforms or combinations thereof, to ensure that *Shim* is properly optimized for each platform it is currently targeting. When referencing *Shim*, you should select the version that best fits the platform your class library or application is targeting, otherwise *Shim* will work sub-optimally or not at all.
+
+When applying *Shim* via *NuGet*, selection of the proper *Shim* version is done automatically by the *NuGet Package Manager*, so in normal cases you will not have to concern yourself with appointing the correct *Shim* version. It will be handled automatically by *NuGet*.
+
+One crucial thing to keep in mind, though:
+
+> If you are developing an application for a specific platform, for example *Xamarin Android* or .NET, and this application references a Portable Class Library that consumes *Shim*, you need to **explicitly** reference the *Shim* version for the specific platform in your application also! If you reference *Shim* via NuGet, the correct platform version will be automatically picked, but you still need to enter an explicit reference.
