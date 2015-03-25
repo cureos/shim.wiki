@@ -28,3 +28,13 @@ When applying *Shim* via *NuGet*, selection of the proper *Shim* version is done
 One crucial thing to keep in mind, though:
 
 > If you are developing an application for a specific platform, for example *Xamarin Android* or .NET, and this application references a Portable Class Library that consumes *Shim*, you need to **explicitly** reference the *Shim* version for the specific platform in your application also! If you reference *Shim* via NuGet, the correct platform version will be automatically picked, but you still need to enter an explicit reference.
+
+### Why platform-specific versions?
+
+The reason for having platform-specific versions of *Shim* is simple: otherwise it will not work :-)
+
+A *Shim* version aimed for a Portable Class Library will contain implementations of a number of types that are not available in the specific PCL profile, but **are** available for example in .NET or *Xamarin*. If you try to reference (implicitly or explicitly) the PCL version of the *Shim* library in a .NET application, the .NET application will see two implementations of a type with the same name, and this will lead to a build error.
+
+Therefore *Shim* comes in for example a .NET specific version. Instead of providing implementations of the various types in the PCL version of *Shim*, the .NET version only provides type forwarding of the same types, like this:
+
+
