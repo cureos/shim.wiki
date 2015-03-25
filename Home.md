@@ -3,6 +3,7 @@
 ## Wiki pages
 
 [[Overview]]  
+[[Platform targets]]
 [[Why ShimAssembly?]]
 
 ## Additional links
