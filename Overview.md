@@ -43,3 +43,8 @@ With this technique, the .NET application will only see *one* implementation of 
 
 This technique has the added benefit that as long as you are working with the .NET application, you have access to the full implementation of `SerializableAttribute` in the .NET Framework and do not have to rely on the dummy implementation from the *Shim* PCL version. Thus, you will be able to perform binary serialization as usual in your .NET application, even if the application references *Shim*.
 
+### Library naming
+
+All versions of *Shim* are named identically, using strong naming. It is because the libraries have the same strong name that it is possible for example in the .NET application to incorporate the .NET version of the *Shim* library even if the PCL library that the .NET application is incorporating references the PCL version of the *Shim* library. Since the strong name is the same, the .NET and PCL versions of the *Shim* library are interchangeable.
+
+This is an example of the so-called "bait-and-switch" technique, which is described in fair detail in [this](http://log.paulbetts.org/the-bait-and-switch-pcl-trick/) blog post by Pall Betts. The technique has also been used in other projects, perhaps most notably the [PCLStorage](https://github.com/dsplaisted/PCLStorage) project.
