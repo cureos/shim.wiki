@@ -37,4 +37,9 @@ A *Shim* version aimed for a Portable Class Library will contain implementations
 
 Therefore *Shim* comes in for example a .NET specific version. Instead of providing implementations of the various types in the PCL version of *Shim*, the .NET version only provides type forwarding of the same types, like this:
 
+    [assembly: TypeForwardedTo(SerializableAttribute)]
+
+With this technique, the .NET application will only see *one* implementation of the `SerializableAttribute`, and can thus be built without concerns about duplicate type implementations.
+
+This technique has the added benefit that as long as you are working with the .NET application, you have access to the full implementation of `SerializableAttribute` in the .NET Framework and do not have to rely on the dummy implementation from the *Shim* PCL version. Thus, you will be able to perform binary serialization as usual in your .NET application, even if the application references *Shim*.
 
