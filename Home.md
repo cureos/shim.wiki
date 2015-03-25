@@ -1,4 +1,4 @@
-# Home of *Shim*
+# Home of *Shim* wiki
 
 ## Wiki pages
 
