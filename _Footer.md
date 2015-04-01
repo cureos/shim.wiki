@@ -1,0 +1,1 @@
+<p align="center"><img src="https://github.com/cureos/shim/blob/master/NuGet/shim.png" alt="Shim logo" height="50"/></p>
