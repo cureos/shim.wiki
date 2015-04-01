@@ -5,7 +5,7 @@
 
 [[Overview]]  
 [[Platform targets]]  
-[[Why ShimAssembly?]]
+[[Why special Shim types?]]
 
 ## Additional links
 
