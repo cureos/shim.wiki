@@ -6,6 +6,7 @@
 [[Overview]]  
 [[Platform targets]]  
 [[Why special Shim types?]]
+[[Handling missing instance methods]]
 
 ## Additional links
 
