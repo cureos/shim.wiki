@@ -9,7 +9,7 @@
 ### Usage
 [[Why special Shim types?]]  
 [[Handling missing instance methods]]  
-[[Unresolved isses]]  
+[[Unresolved issues]]  
 
 ## Additional links
 [Shim on NuGet](https://www.nuget.org/packages/shim)
