@@ -1,4 +1,4 @@
-## Fields in System.IO.Path
+### Fields in System.IO.Path
 
 In the upcoming version 2, the `ShimPath` class is being deprecated since the PCL profile 328 does not contain the `System.IO.Path` class. 
 
