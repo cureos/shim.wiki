@@ -20,3 +20,5 @@ If, on the other hand, the file of source code contains a mixture of calls, exis
 
     var assembly = ShimAssembly.GetExecutingAssembly();
     var machineName = ShimEnvironment.MachineName;
+***
+**NOTE!** In the upcoming version 2 the `Shim` prefix will be replaced with a `_` suffix. For more information, see discussion at issue [#16](https://github.com/cureos/shim/issues/16).
