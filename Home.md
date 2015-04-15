@@ -2,12 +2,14 @@
 # Home of *Shim* wiki
 
 ## Wiki pages
-
+### General
 [[Overview]]  
 [[Platform targets]]  
+[[Version 2 breaking changes]]  
+### Usage
 [[Why special Shim types?]]  
 [[Handling missing instance methods]]  
+[[Unresolved isses]]  
 
 ## Additional links
-
 [Shim on NuGet](https://www.nuget.org/packages/shim)
