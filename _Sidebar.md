@@ -1,4 +1,4 @@
-__Contribute to continued *Shim* development__
+__Contribute to continued *Shim* development__!
 
 <table>
 <tr>
