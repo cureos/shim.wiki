@@ -11,3 +11,6 @@ The assemblies for the remaining profiles (328, 259 and 111) are only "facades";
 
 Now, why are there (currently) three different "facade" PCL assemblies of *Shim*? The answer is, because different PCL profiles support different subsets of .NET.
 
+For example, the `Path` class (in the `System.IO` namespace) is available in the .NET portable subset of profiles 111 and 259, but **not** in profile 328! Therefore, *Shim* for PCL profile 328 declares the `Path` class. If another profile 328 portable class library references this *Shim*  version, it will see **one** declaration of the `System.IO.Path` class. However! If a profile 259 PCL tries to reference the profile 328 *Shim* version, it will see 2 (two!) competing `System.IO.Path` declarations, and there will be a type resolution error.
+
+To workaround this potential collision issue, *Shim* is therefore also available in a PCL profile 259 version, where `System.IO.Path` is declared via indirection, i.e. using the `TypeForwardedTo` attribute.
