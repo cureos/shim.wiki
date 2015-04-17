@@ -5,8 +5,8 @@
 ### General
 [[Overview]]  
 [[Platform targets]]  
-[[Version 2 breaking changes]]  
 [[Need for multiple PCL versions]]  
+[[Version 2 breaking changes]]  
 ### Usage
 [[Why special Shim types?]]  
 [[Handling missing instance methods]]  
