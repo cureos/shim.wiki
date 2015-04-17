@@ -9,6 +9,7 @@
 ### Usage
 [[Why special Shim types?]]  
 [[Handling missing instance methods]]  
+[[Handling missing instance properties]]  
 [[Unresolved issues]]  
 
 ## Additional links
