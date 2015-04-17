@@ -5,12 +5,14 @@
 ### General
 [[Overview]]  
 [[Platform targets]]  
+[[Projects using Shim]]  
 [[Need for multiple PCL versions]]  
 [[Version 2 breaking changes]]  
 ### Usage
 [[Why special Shim types?]]  
 [[Handling missing instance methods]]  
 [[Handling missing instance properties]]  
+[[Target specific limitations]]  
 [[Unresolved issues]]  
 
 ## Additional links
