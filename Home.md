@@ -12,7 +12,7 @@
 [[Why special Shim types?]]  
 [[Handling missing instance methods]]  
 [[Handling missing instance properties]]  
-[[Target specific limitations]]  
+[[File name based IO]]  
 [[Unresolved issues]]  
 
 ## Additional links
